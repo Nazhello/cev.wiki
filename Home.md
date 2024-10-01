@@ -1,0 +1,5 @@
+Welcome to the wiki!
+
+HELLO!NZ100124/E[KM?]H1E1^START!(CC)EW
++SUPPORT/GİTHUB
+ __``
